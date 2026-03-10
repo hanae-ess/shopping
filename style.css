@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  text-align: center;
+  padding: 30px;
+}
+
+.cart {
+  background: white;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 15px 0;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.like {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.like.active {
+  color: red;
+}
